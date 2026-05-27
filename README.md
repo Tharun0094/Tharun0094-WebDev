@@ -1,5 +1,5 @@
 
-# Tharun0094-WebDev
+# Tharun0094
 
 🚀 My personal repository for web development practice and projects.
 
